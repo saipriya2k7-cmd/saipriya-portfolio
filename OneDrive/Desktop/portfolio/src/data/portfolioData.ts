@@ -10,8 +10,8 @@ export const portfolioData: PortfolioData = {
     "AI/ML engineering student at Mysuru Royal Institute of Technology passionate about exploring artificial intelligence, strengthening foundations in Python, DSA, and machine learning, and building practical solutions that make a difference.",
   availabilityLabel: "OPEN TO AI/ML ROLES & COLLABORATIONS",
   locationLabel: "MYSURU, INDIA",
-  portraitUrl: "/saipriya-sticker.png",
-  stickers: ["/saipriya-sticker.png", "/sticker_face_2.png"],
+  portraitUrl: "./saipriya-sticker.png",
+  stickers: ["./saipriya-sticker.png", "./sticker_face_2.png"],
   heroStats: [
     { value: "9.56", label: "FIRST YEAR CGPA" },
     { value: "05+", label: "PROJECTS BUILT" },

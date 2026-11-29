@@ -71,7 +71,7 @@ export const HomePage: React.FC = () => {
               className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/85 to-transparent z-10"
             />
             <img
-              src="/saipriya-sticker.png"
+              src="./saipriya-sticker.png"
               alt="Saipriya V"
               className="h-full w-full object-contain object-bottom mix-blend-lighten select-none"
               style={{

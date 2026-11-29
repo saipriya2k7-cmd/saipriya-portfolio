@@ -49,7 +49,7 @@ export const ResumePage: React.FC = () => {
           <div className="flex flex-col items-center text-center border-b border-white/10 pb-8">
             <div className="h-28 w-28 sm:h-32 sm:w-32 rounded-full border-2 border-[#E11D2A] p-1 bg-[#0A0A0A] shadow-[0_0_24px_rgba(225,29,42,0.3)] overflow-hidden">
               <img
-                src="/resume-face.jpg"
+                src="./resume-face.jpg"
                 alt={name}
                 className="h-full w-full rounded-full object-cover object-[50%_20%]"
               />
