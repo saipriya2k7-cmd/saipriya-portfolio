@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #0a0a0a;
+    --bg-surface: #121212;
+    --accent-crimson: #c81d25;
+    --accent-crimson-dark: #5c090e;
+    --border-subtle: rgba(255, 255, 255, 0.12);
+  }
+
+  body {
+    background-color: var(--bg-obsidian);
+    color: #ffffff;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display-condensed {
+  font-family: "Anton", Impact, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-script-accent {
+  font-family: "Caveat", cursive;
+}
+
+.crimson-vignette {
+  background: radial-gradient(
+    circle at 75% 45%,
+    rgba(165, 18, 25, 0.38) 0%,
+    rgba(92, 9, 14, 0.22) 42%,
+    rgba(10, 10, 10, 0.96) 80%
+  );
+}
+
+.crimson-card-glow {
+  background: radial-gradient(
+    circle at 80% 25%,
+    rgba(185, 24, 32, 0.35) 0%,
+    rgba(75, 7, 12, 0.25) 55%,
+    rgba(12, 12, 12, 0.98) 100%
+  );
+}
